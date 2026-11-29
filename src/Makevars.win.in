@@ -2,4 +2,4 @@
 @CXXSTD@
 
 ## We need headers from our package, the directory is not automatically included
-PKG_CXXFLAGS = -I../inst/include
+PKG_CXXFLAGS = -I../inst/include -DHAS_TM_ZONE=0

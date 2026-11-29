@@ -1,3 +1,7 @@
+2026-11-29  Dirk Eddelbuettel  <edd@debian.org>
+
+	* src/Makevars.win.in: Define HAS_TM_ZONE=0
+
 2026-07-28  Dirk Eddelbuettel  <edd@debian.org>
 
 	* inst/tinytest/test_nanotime.R: Also accept 'aarch64' for arm platforms
