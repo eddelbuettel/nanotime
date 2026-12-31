@@ -587,6 +587,8 @@ expect_identical(seq(as.nanotime(1), by=1e9, length.out=10), as.nanotime(seq(1, 
 expect_identical(seq(as.nanotime(1), by=1e9, along.with=1:10), as.nanotime(seq(1, by=1e9, length.out=10)))
 expect_identical(seq(from=as.nanotime(1), to=as.nanotime(10e9), by=1e9), as.nanotime(seq(1, 10e9, by=1e9)))
 expect_identical(seq(from=as.nanotime(1), to=as.nanotime(9e9+1), length.out=10), as.nanotime(seq(1, 10e9, by=1e9)))
+expect_identical(seq(from=as.nanotime(1), to=as.nanotime(10), length.out=1), as.nanotime(1))
+expect_identical(seq(from=as.nanotime(5), to=as.nanotime(5), length.out=4), as.nanotime(rep(5, 4)))
 expect_identical(seq(as.nanotime(1), by=as.nanoduration(1e9), length.out=10), as.nanotime(seq(1, by=1e9, length.out=10)))
 expect_identical(seq(as.nanotime(1), as.nanotime(10e9), by=as.nanoduration(1e9)), as.nanotime(seq(1, 10e9, by=1e9)))
 
