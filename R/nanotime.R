@@ -759,7 +759,7 @@ seq.nanotime <-
         ## cannot be with 'period', so just call the S3 function:
         ## calculate 'by' because of 'bit64' bug:
         by = as.integer64((to - from) / (length.out - 1))
-        nanotime(seq(as.integer64(from), as.integer64(to), by, NULL, NULL, ...))
+        nanotime(seq(as.integer64(from), as.integer64(to), by=by, ...))
     }
     else if (missing(to) || is.null(to)) {
         if (length(by) != 1L) stop("'by' must be of length 1")
@@ -772,7 +772,7 @@ seq.nanotime <-
             period_seq_from_length_impl(from, by, as.integer64(length.out), args$tz)
         } else {
             nanotime(seq(as.integer64(from), by=as.integer64(by),
-                         length.out=length.out, along.with=along.with, ...))
+                         length.out=length.out, ...))
         }
     }
     else stop("too many arguments")

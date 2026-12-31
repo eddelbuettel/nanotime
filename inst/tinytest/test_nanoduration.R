@@ -450,10 +450,17 @@ expect_identical(as.nanoduration(hour), as(hour, "nanoduration"))
 ## test seq:
 expect_identical(seq(as.nanoduration("00:00:00"), by=as.nanoduration("00:00:01"), length.out=10),
                  as.nanoduration(seq(0, by=1e9, length.out=10)))
+expect_identical(seq(as.nanoduration("00:00:00"), by=as.nanoduration("00:00:01"), along.with=1:10),
+                 as.nanoduration(seq(0, by=1e9, along.with=1:10)))
+expect_identical(seq(as.nanoduration("00:00:00"), to=as.nanoduration("00:00:09"), by=as.nanoduration("00:00:03")),
+                 as.nanoduration(seq(0, to=9e9, by=3e9)))
 expect_identical(seq(as.nanoduration("00:00:00"), to=as.nanoduration("00:00:09"), length.out=10),
                  as.nanoduration(seq(0, by=1e9, length.out=10)))
 expect_identical(seq(as.nanoduration("00:00:00"), to=as.nanoduration("00:00:09"), along.with=1:10),
                  as.nanoduration(seq(0, by=1e9, along.with=1:10)))
+expect_error(seq(as.nanoduration("00:00:00"), to=as.nanoduration("00:00:09"),
+                 by=as.nanoduration("00:00:01"), length.out=10),
+             "too many arguments")
 
 ## all.equal
 ##test_all.equal_nanotime_any <- function() {
