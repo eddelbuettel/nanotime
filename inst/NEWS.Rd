@@ -3,6 +3,17 @@
 \newcommand{\ghpr}{\href{https://github.com/eddelbuettel/nanotime/pull/#1}{##1}}
 \newcommand{\ghit}{\href{https://github.com/eddelbuettel/nanotime/issues/#1}{##1}}
 
+\section{Changes in version 0.3.16 [unreleased] (2027-01-01)}{
+  \itemize{
+    \item Use S3 dispatch rather than direct \pkg{bit64} method calls
+    (Michael Chirico in \ghpr{161} fixing \ghit{160})
+    \item Avoid forwarding \code{NULL} defaults to \code{seq()} for \pkg{bit64}
+    (Michael Chirico in \ghpr{162} fixing \ghit{163})
+    \item Delegate \code{seq.nanotime()} directly to \code{bit64} (Michael
+    Chirico in \ghpr{1651} fixing \ghit{164})
+  }
+}
+
 \section{Changes in version 0.3.15 (2026-05-21)}{
   \itemize{
     \item Add extra \code{const_cast} as one CRAN machine with more ancient
