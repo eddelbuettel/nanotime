@@ -1,5 +1,7 @@
 2027-01-01  Dirk Eddelbuettel  <edd@debian.org>
 
+	* DESCRIPTION (Version, Date): Roll micro version and date
+
 	* .github/workflows/ci.yaml: Update and shorten as checkout step is
 	now part of r-ci action, add CODECOV_TOKEN setting
 
