@@ -1,3 +1,8 @@
+2027-01-01  Dirk Eddelbuettel  <edd@debian.org>
+
+	* .github/workflows/ci.yaml: Update and shorten as checkout step is
+	now part of r-ci action, add CODECOV_TOKEN setting
+
 2026-12-31  Michael Chirico  <michaelchirico4@gmail.com>
 
 	* R/nanoduration.R (seq.nanoduration): Correct delegation to
