@@ -757,9 +757,7 @@ seq.nanotime <-
     else if (length.out == 0L) nanotime()
     else if (missing(by) || is.null(by)) {
         ## cannot be with 'period', so just call the S3 function:
-        ## calculate 'by' because of 'bit64' bug:
-        by = as.integer64((to - from) / (length.out - 1))
-        nanotime(seq(as.integer64(from), as.integer64(to), by=by, ...))
+        nanotime(seq(as.integer64(from), as.integer64(to), length.out=length.out, ...))
     }
     else if (missing(to) || is.null(to)) {
         if (length(by) != 1L) stop("'by' must be of length 1")

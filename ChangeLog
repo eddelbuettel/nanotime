@@ -1,3 +1,9 @@
+2027-01-01  Michael Chirico  <chiricom@google.com>
+
+	* R/nanotime.R (seq.nanotime): Delegate length.out= handling to
+	bit64's seq() method for correctness, consistency
+	* inst/tinytest/test_nanoduration.R: Expand seq() coverage
+
 2027-01-01  Dirk Eddelbuettel  <edd@debian.org>
 
 	* DESCRIPTION (Version, Date): Roll micro version and date
@@ -5,7 +11,7 @@
 	* .github/workflows/ci.yaml: Update and shorten as checkout step is
 	now part of r-ci action, add CODECOV_TOKEN setting
 
-2026-12-31  Michael Chirico  <michaelchirico4@gmail.com>
+2026-12-31  Michael Chirico  <chiricom@google.com>
 
 	* R/nanoduration.R (seq.nanoduration): Correct delegation to
 	bit64's seq() method for compatibility with upcoming bit64 4.9.0
