@@ -1,3 +1,11 @@
+2026-12-31  Michael Chirico  <michaelchirico4@gmail.com>
+
+	* R/nanoduration.R (seq.nanoduration): Correct delegation to
+	bit64's seq() method for compatibility with upcoming bit64 4.9.0
+	* R/nanotime.R (seq.nanotime): Do not forward NULL length.out /
+	along.with arguments to seq()
+	* inst/tinytest/test_nanoduration.R: Expand seq() coverage
+
 2026-11-29  Dirk Eddelbuettel  <edd@debian.org>
 
 	* src/Makevars.win.in: Define HAS_TM_ZONE=0
